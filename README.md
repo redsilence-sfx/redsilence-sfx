@@ -1,46 +1,64 @@
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=redsilence-sfx&color=brightgreen&style=plastic&label=Profile+Views" alt="Profile Views">
+
+  <!-- Header Banner / Title -->
+  <h1>Hey there, I'm <span style="color: #2ea44f;">redsilence</span> 👋</h1>
+  <p><b>Security Researcher • WhatsApp Protocol Explorer • UI/UX Enthusiast</b></p>
+
+  <!-- Badges -->
+  <p>
+    <a href="https://t.me/rdsimmune">
+      <img src="https://img.shields.io/badge/Telegram-@rdsimmune-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+    </a>
+    <img src="https://img.shields.io/badge/Focus-WA%20Protocols%20%26%20MEX-075e54?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Focus">
+    <img src="https://komarev.com/ghpvc/?username=redsilence-sfx&color=0e1117&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views">
+  </p>
+
+  <br>
+
+  <!-- Avatar -->
+  <a href="https://github.com/redsilence-sfx">
+    <img src="https://files.catbox.moe/tphgqr.jpg" width="130" style="border-radius: 50%; border: 2px solid #30363d;" alt="redsilence avatar" />
+  </a>
+
 </div>
-<br> 
-
-<h1 align="center">Olá, eu sou redsilence.sfx!</h1>
-
-<p align="center">
-  <img src="https://files.catbox.moe/ywxojj.png" width="200" alt="Sobre mim?">
-</p>
-
-<br>
-
-<h4 align="center">Yeah!, não tenho muito o que dizer aqui, a questão é que gosto de coisas que cheiram a exploração no sistema do WhatsApp e em designers de UI/UX.</h4>
 
 <br>
 
 ---
 
-<h3 align="center">Sobre mim?</h3>
+### ⚡ About Me
 
-<img align="left" src="https://files.catbox.moe/tphgqr.jpg" width="130px" alt="Profile Picture"/>
-
-```csharp
-# Brief Info
-
-─── ───────────── ───  ───
-
-Ainda não há biografia aqui.
-
-─── ───────────── ───  ───
-
+```yaml
+identity: redsilence
+specialization:
+  - WhatsApp Protocol Reverse Engineering (MEX & Baileys)
+  - Network Traffic & Binary Stanza Analysis (XMPP / Noise)
+  - Intuitive UI/UX Interface Design
+mindset: "Curiosity-driven engineering and breaking closed protocols."
+status: Building stealthy tools and exploring internal APIs.
 ```
 
-<p align="center"> 
-  <samp>
-    <b>ꗥ Entre em contato comigo se precisar de alguma coisa. ꗥ</b>
-    <br>
-    <a href="https://t.me/bravo6core">ꪶ Esta é a minha conta do Telegram. ꫂ</a>
-    <br>
-  </samp>
-</p><h2 align="center">Obrigado pela sua visita! ☘️</h2>
+- 🔍 **Core Focus**: Exploring internal WhatsApp protocols, GraphQL MEX engines, and real-time socket architecture.
+- 🎨 **Design**: Obsessed with crafting sleek, minimal, and modern interfaces.
+- 💬 **Ask me about**: WhatsApp socket mechanics, custom Baileys implementations, and Telegram bots.
+- 📬 **Reach Me**: Available on Telegram via [@rdsimmune](https://t.me/rdsimmune).
 
 ---
 
-<sup>Tenha grandes expectativas em relação a mim, para que você se sinta decepcionado(a)., KKKKKKKK.. :)</sup> <img src="https://giphy.com/gifs/naruto-shippuden-niNTPEoAhOSli" width="30">
+### 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+---
+
+<div align="center">
+  <p><i>"Don't build to impress the surface. Build to understand the core."</i></p>
+  <sub align="center">© redsilence • 2026</sub>
+</div>
